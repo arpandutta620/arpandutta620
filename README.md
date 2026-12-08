@@ -24,6 +24,6 @@ about web development and building practical projects.
 
 ### 🤝 Connect With Me
 
-- LinkedIn:linkedin.com/in/arpan-dutta-541666399
-- 
+- LinkedIn: linkedin.com/in/arpan-dutta-541666399
+
 ⭐ Thanks for visiting my profile!
