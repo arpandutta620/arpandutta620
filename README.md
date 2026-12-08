@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Arpan Dutta 👋
 
-<!--
-**arpandutta620/arpandutta620** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Full Stack Developer | B.Tech CSE Student
 
-Here are some ideas to get you started:
+I'm a Computer Science Engineering student passionate
+about web development and building practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning React.js
+- 💻 Interested in Full Stack Development
+- 🚀 Building projects to improve my development skills
+- 🎯 Focused on learning and growing as a developer
+
+### 🛠️ Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- Git & GitHub
+- React.js (Learning)
+
+### 📌 Projects
+
+- Weather App – Built using HTML, CSS and JavaScript.
+
+### 🤝 Connect With Me
+
+- LinkedIn:linkedin.com/in/arpan-dutta-541666399
+- 
+⭐ Thanks for visiting my profile!
